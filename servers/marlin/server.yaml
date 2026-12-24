@@ -1,0 +1,22 @@
+name: marlin
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: productivity
+  tags:
+    - productivity
+    - ecommerce
+    - wholesale
+    - remote
+about:
+  title: Marlin
+  description: Check, correct and confirm wholesale orders that arrive by email, PDF, Excel and WhatsApp
+  icon: https://marlindesk.com/apple-icon.png
+remote:
+  transport_type: streamable-http
+  url: https://marlindesk.com/api/mcp
+oauth:
+  - provider: marlin
+    secret: marlin.personal_access_token
+    env: MARLIN_PERSONAL_ACCESS_TOKEN
